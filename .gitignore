@@ -1,0 +1,24 @@
+# Pasta de build do Maven (contém os .class compilados e o artefato final)
+target/
+
+# Arquivos compilados do Java
+*.class
+
+# Arquivos de log
+*.log
+
+# Arquivos e pastas geradas pelo IDE Eclipse
+.classpath
+.project
+.settings/
+
+# Arquivos e pastas geradas pelo IntelliJ IDEA
+.idea/
+*.iml
+
+# Pasta de configurações do VS Code
+.vscode/
+
+# Arquivos de sistema operacional
+.DS_Store
+Thumbs.db
